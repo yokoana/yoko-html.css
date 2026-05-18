@@ -1,12 +1,14 @@
-body{
-    color: white;
-    background-color: black;
+body {
+    background-color:  #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    background-image: src("");
 
 }
-
-ul {
-    display: flex;
-    justify-content:space-between;
-
-
+ 
+header {
+    background-color:  #f6d8f7;
+    color: white;
+    padding: 20px;
 }
